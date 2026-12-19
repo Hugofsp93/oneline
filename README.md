@@ -1,8 +1,8 @@
-<div align="center">
-
-<img src="https://sorcerers.app/icon.png" alt="Sorcerer logo" width="96">
+<img src="https://sorcerers.app/icon.png" alt="Sorcerer logo" width="36" align="right">
 
 # oneline
+
+<div align="left">
 
 **A status line without the extra line.**
 
@@ -46,8 +46,3 @@ Then start a new session.
 ```
 /plugin uninstall oneline@oneline
 ```
-
-## Pairs well with
-
-- [prompt-light](https://github.com/Hugofsp93/prompt-light): your prompts on a band in your theme's accent color.
-- [fold-answers](https://github.com/Hugofsp93/fold-answers): fold long answers away and keep only your prompts.
