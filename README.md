@@ -17,7 +17,7 @@
 Claude Code fills the line under the prompt with hints you stop reading after day one. **oneline** replaces them with what you actually check, and nothing more:
 
 ```
-before  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+before  ⏵⏵ auto mode on (shift+tab to cycle)
 after   ⏵⏵ auto mode on · Opus 5.5 │ my-project ███░░░░░░░ 31%
 ```
 
