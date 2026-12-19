@@ -6,29 +6,16 @@
 
 **A status line without the extra line.**
 
-<img src="assets/preview.gif" alt="oneline in Claude Code: mode, model, folder and a context meter on the footer line under the prompt" width="760">
+Mode, model, folder and a context meter on the footer line you already have.
+
+<img src="assets/oneline-auto.png" alt="oneline footer in auto mode" width="800"><br>
+<img src="assets/oneline-accept-edits.png" alt="oneline footer in accept edits mode" width="800"><br>
+<img src="assets/oneline-plan.png" alt="oneline footer in plan mode" width="800"><br>
+<img src="assets/oneline-bypass.png" alt="oneline footer in bypass permissions mode" width="800">
 
 </div>
 
 ---
-
-## What it does
-
-Claude Code's status line always takes a row of its own, above the footer. **oneline** puts the same information on the footer line that is already there:
-
-```
-before  [Opus 5.5] 📁 my-project | 18% context
-        ⏵⏵ auto mode on (shift+tab to cycle)
-
-after   ⏵⏵ auto mode on · Opus 5.5 │ my-project ██░░░░░░░░ 18%
-```
-
-- **Model**, written the short way: `claude-opus-5-5` becomes `Opus 5.5`.
-- **Folder** you are working in.
-- **Context meter**: how full the context window is, refreshed after every answer.
-- **Mode** stays as Claude Code draws it, color and all.
-
-No script to write, no `statusLine` setting, no extra row. The keyboard hints on that line give way to make room; the keys still work.
 
 ## Install
 
@@ -41,8 +28,26 @@ Inside Claude Code:
 
 Then start a new session.
 
+## Before and after
+
+```
+before  [Opus 5.5] 📁 my-project | 18% context
+        ⏵⏵ auto mode on (shift+tab to cycle)
+
+after   ⏵⏵ auto mode on · Opus 5.5 │ my-project ██░░░░░░░░ 18%
+```
+
+## Good to know
+
+- No script to write and no `statusLine` setting needed.
+- The keyboard hints on that line give way to make room. The keys still work.
+
 ## Uninstall
 
 ```
 /plugin uninstall oneline@oneline
 ```
+
+## More mods
+
+Part of [sorcerer-mods](https://github.com/Hugofsp93/sorcerer-mods): small mods that make Claude Code cooler to work in.
