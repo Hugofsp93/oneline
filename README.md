@@ -14,17 +14,20 @@
 
 ## What it does
 
-Claude Code spreads what you need to know across the screen. **oneline** keeps the essentials on the hint line you already have under the prompt, and nothing more:
+Claude Code fills the line under the prompt with hints you stop reading after day one. **oneline** replaces them with what you actually check, and nothing more:
 
 ```
-? for shortcuts │ Opus 5.5 │ my-project ███░░░░░░░ 31%
+before  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+after   ⏵⏵ auto mode on · Opus 5.5 │ my-project ███░░░░░░░ 31%
 ```
+
+- **Mode** stays as Claude Code draws it, color and all.
 
 - **Model**, written the short way: `claude-opus-5-5` becomes `Opus 5.5`.
 - **Folder** you are working in.
 - **Context meter**: how full the context window is, refreshed after every answer.
 
-No status line script, no extra row, no settings.
+The keys still work: only the hint text (`(shift+tab to cycle)`, `? for shortcuts`, `esc to interrupt`) is gone. No status line script, no extra row, no settings.
 
 ## Install
 

@@ -15,8 +15,10 @@ export const register: Register = on => {
   on('ui.render', { component: 'PromptHint' }, async ($, e, next) => {
     const [model, root, { context }] = await Promise.all([$.session.model(), $.session.root(), $.session.usage()])
     const pct = context.percent ?? 0
-    const tail = ` │ ${prettyModel(model)} │ ${root.split('/').pop()} ${bar(pct)} ${pct}%`
-    return next({ ...e, props: { ...e.props, tail } })
+    // The engine still draws the mode pill ("⏵⏵ auto mode on") before the hint; the hint's own
+    // text ("(shift+tab to cycle)", "? for shortcuts") is dropped for ours.
+    const hint = `${prettyModel(model)} │ ${root.split('/').pop()} ${bar(pct)} ${pct}%`
+    return next({ ...e, props: { ...e.props, hint } })
   })
 
   // context % changes after each response
