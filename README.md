@@ -2,11 +2,9 @@
 
 # oneline
 
-**Clean the useless info out of your Claude.**
+**A status line without the extra line.**
 
-*"I will permit it to pass over me and through me."* And when it has gone past, only one line will remain.
-
-<img src="assets/preview.gif" alt="oneline in Claude Code: model, folder and a context meter at the end of the hint line under the prompt" width="760">
+<img src="assets/preview.gif" alt="oneline in Claude Code: mode, model, folder and a context meter on the footer line under the prompt" width="760">
 
 </div>
 
@@ -14,20 +12,21 @@
 
 ## What it does
 
-Claude Code fills the line under the prompt with hints you stop reading after day one. **oneline** replaces them with what you actually check, and nothing more:
+Claude Code's status line always takes a row of its own, above the footer. **oneline** puts the same information on the footer line that is already there:
 
 ```
-before  ⏵⏵ auto mode on (shift+tab to cycle)
-after   ⏵⏵ auto mode on · Opus 5.5 │ my-project ███░░░░░░░ 31%
-```
+before  [Opus 5.5] 📁 my-project | 18% context
+        ⏵⏵ auto mode on (shift+tab to cycle)
 
-- **Mode** stays as Claude Code draws it, color and all.
+after   ⏵⏵ auto mode on · Opus 5.5 │ my-project ██░░░░░░░░ 18%
+```
 
 - **Model**, written the short way: `claude-opus-5-5` becomes `Opus 5.5`.
 - **Folder** you are working in.
 - **Context meter**: how full the context window is, refreshed after every answer.
+- **Mode** stays as Claude Code draws it, color and all.
 
-The keys still work: only the hint text (`(shift+tab to cycle)`, `? for shortcuts`, `esc to interrupt`) is gone. No status line script, no extra row, no settings.
+No script to write, no `statusLine` setting, no extra row. The keyboard hints on that line give way to make room; the keys still work.
 
 ## Install
 
