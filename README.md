@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://sorcerers.app/icon.png" alt="Sorcerer logo" width="96">
+
 # oneline
 
 **A status line without the extra line.**
@@ -49,9 +51,3 @@ Then start a new session.
 
 - [prompt-light](https://github.com/Hugofsp93/prompt-light): your prompts on a band in your theme's accent color.
 - [fold-answers](https://github.com/Hugofsp93/fold-answers): fold long answers away and keep only your prompts.
-
-<div align="center">
-
-<sub>Made on Arrakis. The spice must flow.</sub>
-
-</div>
