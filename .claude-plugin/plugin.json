@@ -1,0 +1,9 @@
+{
+  "name": "oneline",
+  "version": "0.1.0",
+  "description": "Clean the useless info out of your Claude: model, folder and context meter merged into the hint line under the prompt",
+  "author": { "name": "Hugofsp93", "url": "https://github.com/Hugofsp93" },
+  "homepage": "https://github.com/Hugofsp93/oneline",
+  "repository": "https://github.com/Hugofsp93/oneline",
+  "keywords": ["footer", "status", "context", "minimal", "terminal", "mod"]
+}
